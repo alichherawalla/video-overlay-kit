@@ -10,6 +10,8 @@
   <em>Free · zero per-render cost · MIT · MCP-driven · runs on your machine</em>
 </p>
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-alichherawalla-video-overlay-kit-80d62fb0/badge.svg)](https://www.tensorblock.co/mcp/servers/github-alichherawalla-video-overlay-kit-80d62fb0)
+
 <p align="center">
   <img src="docs/assets/og.png" alt="VideoOverlayKit cover" width="100%" />
 </p>
